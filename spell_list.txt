@@ -1,0 +1,302 @@
+COMPENDIUM OF SPELLS AND CHARMS
+A Guide to Common and Uncommon Magic
+==========================================
+
+This document catalogs various spells, charms, curses, and jinxes used throughout the 
+wizarding world, organized by category. Each entry includes the incantation, pronunciation 
+(where relevant), effect, and any notable information about difficulty or restrictions.
+
+
+DEFENSIVE SPELLS AND COUNTER-CURSES
+==========================================
+
+EXPELLIARMUS (The Disarming Charm)
+Pronunciation: ex-pel-ee-AR-mus
+Effect: Disarms an opponent, causing their wand to fly out of their hand. In some cases, 
+if performed with enough power, it can knock the opponent backward.
+Notes: This spell is considered Harry Potter's signature spell. It is a defensive spell 
+that neutralizes threats without causing serious harm. Particularly effective in duels, 
+though some consider it too passive for serious combat situations.
+
+PROTEGO (The Shield Charm)
+Pronunciation: pro-TAY-go
+Effect: Creates an invisible magical barrier that deflects minor to moderate hexes, jinxes, 
+and curses. The strength of the shield depends on the caster's skill and magical power.
+Notes: Advanced variations include Protego Totalum (shields an area) and Protego Maxima 
+(creates a powerful magical barrier). The shield charm is a fundamental defensive spell 
+taught in Defense Against the Dark Arts classes.
+
+EXPECTO PATRONUM (The Patronus Charm)
+Pronunciation: ex-PEK-toh pa-TROH-num
+Effect: Conjures a Patronus, a guardian made of positive energy that takes the form of 
+an animal unique to each witch or wizard. Patronuses are the only known defense against 
+Dementors and can also be used to send messages.
+Notes: Considered one of the most difficult defensive spells to master. Requires the 
+caster to focus on their happiest memory while performing the incantation. A fully 
+corporeal Patronus (one with a distinct animal form) indicates advanced magical ability. 
+Many adult wizards can only produce a formless silvery vapor.
+
+FINITE INCANTATEM
+Pronunciation: fi-NEE-tay in-can-TAH-tem
+Effect: General counter-spell that terminates all spell effects in its area of effect.
+Notes: Useful for ending minor jinxes and hexes. May not work on more powerful magic or 
+curses that have been specifically designed to resist counter-spells.
+
+RIDDIKULUS (Boggart-Banishing Spell)
+Pronunciation: rih-dih-KUL-lus
+Effect: Transforms a Boggart (a creature that takes the shape of the viewer's worst fear) 
+into something humorous, rendering it powerless through laughter.
+Notes: Requires the caster to imagine their fear transformed into something funny while 
+speaking the incantation. Most effective when performed in front of a group, as collective 
+laughter strengthens the spell's power.
+
+
+OFFENSIVE SPELLS AND HEXES
+==========================================
+
+STUPEFY (Stunning Spell)
+Pronunciation: STOO-peh-fye
+Effect: Stuns the target, rendering them unconscious. Multiple stunning spells hitting 
+simultaneously can be dangerous or even fatal.
+Notes: The spell produces a jet of red light. It is one of the most commonly used combat 
+spells and is considered relatively safe when used properly. The stunned person can be 
+revived with Rennervate.
+
+PETRIFICUS TOTALUS (Full Body-Bind Curse)
+Pronunciation: peh-TRI-fi-cus to-TAH-lus
+Effect: Temporarily paralyzes the target, causing their arms and legs to snap together 
+and their body to go rigid. The person remains conscious but unable to move or speak.
+Notes: Can be ended with Finite Incantatem. While not causing permanent damage, it leaves 
+the victim vulnerable and helpless until the curse is lifted.
+
+IMPEDIMENTA (Impediment Jinx)
+Pronunciation: im-ped-ih-MEN-tah
+Effect: Slows down or stops the movement of people or objects. Can be used to create 
+magical obstacles or hinder pursuers.
+Notes: The strength and duration of the jinx depend on the caster's skill. Particularly 
+useful for buying time during dangerous situations.
+
+LEVICORPUS (Levitation Jinx)
+Pronunciation: lev-ee-COR-pus
+Effect: Dangles the target upside-down by the ankle, suspending them in midair.
+Notes: Created by Severus Snape during his school years. The nonverbal version was 
+particularly popular among students. The counter-curse is Liberacorpus. Considered more 
+of a bullying spell than a serious combat hex.
+
+CONFRINGO (Blasting Curse)
+Pronunciation: con-FRIN-go
+Effect: Causes the target to explode or burst into flames.
+Notes: A dangerous curse that should only be used in serious combat situations. Can cause 
+significant damage to both living targets and objects.
+
+
+THE UNFORGIVABLE CURSES
+==========================================
+
+These three curses are classified as "Unforgivable" by the Ministry of Magic. Use of any 
+Unforgivable Curse on another human being carries an automatic sentence to Azkaban prison.
+
+AVADA KEDAVRA (The Killing Curse)
+Pronunciation: ah-VAH-dah keh-DAV-rah
+Effect: Causes instant, painless death to the target. Produces a flash of green light.
+Notes: There is no known counter-curse or method of blocking this curse except for physical 
+barriers or sacrificial protection powered by love. Harry Potter is the only known person 
+to have survived this curse. Requires powerful magic and genuine murderous intent to cast 
+successfully.
+Lord Voldemort's all time favorite.
+
+CRUCIO (The Cruciatus Curse)
+Pronunciation: KROO-see-oh
+Effect: Inflicts intense, excruciating pain on the victim without causing physical injury. 
+Prolonged use can cause permanent psychological damage or insanity.
+Notes: Requires the caster to genuinely desire to cause pain and suffering. Like the 
+Killing Curse, it requires powerful magic and evil intent. Neville Longbottom's parents 
+were tortured into insanity by this curse.
+
+IMPERIO (The Imperius Curse)
+Pronunciation: im-PEER-ee-oh
+Effect: Allows the caster to take complete control of the victim's actions. The victim 
+enters a dreamlike state and will do anything the caster commands.
+Notes: Can be resisted by those with strong wills, though this is extremely difficult. 
+Often used by dark wizards to force others to commit crimes while claiming innocence. 
+Harry Potter demonstrated the ability to resist this curse.
+
+
+HOUSEHOLD AND UTILITY SPELLS
+==========================================
+
+LUMOS (Wand-Lighting Charm)
+Pronunciation: LOO-mos
+Effect: Causes the tip of the caster's wand to light up, providing illumination. The 
+brightness can be adjusted by varying the emphasis on the incantation.
+Notes: One of the first spells taught to young witches and wizards. The counter-charm 
+is Nox, which extinguishes the light. Variations include Lumos Maxima (brighter light) 
+and Lumos Solem (produces sunlight).
+
+ALOHOMORA (Unlocking Charm)
+Pronunciation: ah-loh-ho-MOR-ah
+Effect: Unlocks doors, windows, and other objects sealed by non-magical means. May work 
+on some magical locks depending on the caster's skill versus the lock's enchantments.
+Notes: Hermione Granger uses this spell frequently throughout the series. More powerful 
+magical locks and protections cannot be bypassed with this simple charm.
+
+REPARO (Mending Charm)
+Pronunciation: reh-PAR-oh
+Effect: Repairs broken objects, restoring them to their original condition.
+Notes: The spell's effectiveness depends on the extent of the damage and the caster's 
+skill. Some magical damage or extremely complex objects may be beyond repair with this 
+charm alone. Hermione successfully uses it to repair Harry's broken glasses multiple times.
+
+SCOURGIFY (Scouring Charm)
+Pronunciation: SKUR-jih-fye
+Effect: Cleans objects and removes dirt, grime, or other unwanted substances.
+Notes: A useful household spell. Nymphadora Tonks uses it to clean up after herself, 
+though not always successfully.
+
+WINGARDIUM LEVIOSA (Levitation Charm)
+Pronunciation: win-GAR-dee-um lev-ee-OH-sah
+Effect: Levitates objects, allowing them to float and move through the air at the caster's 
+direction.
+Notes: One of the first charms taught at Hogwarts in first-year Charms class. Proper 
+pronunciation is crucial - as Professor Flitwick emphasizes, it's "lev-ee-OH-sah, not 
+lev-ee-oh-SAR." Different from Levicorpus, which specifically targets living beings.
+
+
+TRANSFIGURATION SPELLS
+==========================================
+
+Transfiguration is the branch of magic that focuses on changing the form or appearance of 
+objects and living things. It is considered one of the most complex and dangerous forms of 
+magic, requiring precision and concentration.
+
+VERA VERTO
+Effect: Transforms animals into water goblets.
+Notes: Taught in second-year Transfiguration class. Demonstrates basic animal-to-object 
+transfiguration principles.
+
+PIERTOTUM LOCOMOTOR
+Pronunciation: pee-air-TOH-tum loh-koh-MOH-tor
+Effect: Animates statues and suits of armor, bringing them to life to follow the caster's 
+commands.
+Notes: Used by Professor McGonagall to defend Hogwarts by animating the castle's statues 
+and armor during the Battle of Hogwarts. Requires considerable magical power to animate 
+multiple objects simultaneously.
+
+EVANESCO (Vanishing Spell)
+Pronunciation: ev-an-ES-koh
+Effect: Vanishes objects, making them disappear into non-being.
+Notes: Taught in fifth-year Transfiguration. Does not destroy objects but removes them 
+from existence. According to Gamp's Law of Elemental Transfiguration, some things cannot 
+be vanished or conjured, including food.
+
+AVIS (Bird-Conjuring Charm)
+Pronunciation: AH-vis
+Effect: Conjures a flock of small birds from the caster's wand.
+Notes: Hermione uses this spell during her Charms O.W.L. exam and later in confrontations. 
+The birds can be directed by the caster's will.
+
+
+HEALING AND RESTORATIVE SPELLS
+==========================================
+
+EPISKEY
+Pronunciation: ee-PIS-key
+Effect: Heals minor injuries such as broken noses or small cuts.
+Notes: Not effective for serious injuries or magical damage. Nymphadora Tonks uses this 
+spell to heal Harry's broken nose.
+
+RENNERVATE
+Pronunciation: ren-er-VAYT
+Effect: Revives someone who has been stunned or knocked unconscious.
+Notes: The counter-spell to Stupefy. Returns the person to consciousness but does not 
+heal injuries.
+
+VULNERA SANENTUR
+Pronunciation: vul-ner-ah sah-NEN-tur
+Effect: Heals wounds and stops bleeding, particularly effective against dark magic injuries.
+Notes: Severus Snape invented this counter-curse to heal injuries caused by his Sectumsempra 
+curse. Must be cast three times while making specific wand movements over the wounds.
+
+TERGEO
+Pronunciation: TER-jee-oh
+Effect: Siphons liquid and cleans up blood, dirt, or other substances.
+Notes: Used by Professor Slughorn to clean up dragon blood and by Hermione to clean 
+various messes. Similar to Scourgify but more specialized for liquids.
+
+
+CONCEALMENT AND DETECTION SPELLS
+==========================================
+
+DISILLUSIONMENT CHARM
+Incantation: Unknown or nonverbal
+Effect: Makes the target blend in with their surroundings like a chameleon, rendering 
+them nearly invisible.
+Notes: Not true invisibility, as careful observation can still detect the distortion. 
+Less effective than an Invisibility Cloak but more accessible to most wizards.
+
+HOMENUM REVELIO
+Pronunciation: HOM-eh-num reh-VEL-ee-oh
+Effect: Reveals the presence of other humans in the vicinity of the caster.
+Notes: Useful for detecting intruders or finding hidden people. Cannot be fooled by 
+Invisibility Cloaks or Polyjuice Potion.
+
+MUFFLIATO
+Pronunciation: muf-lee-AH-to
+Effect: Fills the ears of anyone nearby with an unidentifiable buzzing sound, preventing 
+them from hearing conversations.
+Notes: Invented by Severus Snape during his school years. Hermione finds it in Harry's 
+copy of Advanced Potion-Making and initially disapproves of using spells of unknown origin.
+
+OBSCURO
+Pronunciation: ob-SKYUR-oh
+Effect: Conjures a blindfold over the target's eyes, blocking their vision.
+Notes: Non-damaging way to prevent someone from seeing. Can be removed like a normal 
+blindfold or with a counter-charm.
+
+
+MISCELLANEOUS SPELLS
+==========================================
+
+ACCIO (Summoning Charm)
+Pronunciation: AH-see-oh or AK-ee-oh
+Effect: Summons an object to the caster. Must be used with the object's name: "Accio 
+Firebolt!"
+Notes: The object flies through the air toward the caster. Distance and size of object 
+affect difficulty. Cannot summon living creatures or objects protected by anti-summoning 
+enchantments. One of the spells tested during the Triwizard Tournament.
+
+OBLIVIATE (Memory Charm)
+Pronunciation: oh-BLIV-ee-ate
+Effect: Erases or modifies memories of the target.
+Notes: Extremely useful for maintaining the International Statute of Wizarding Secrecy 
+by removing Muggles' memories of magic. However, if performed incorrectly or too 
+powerfully, it can cause permanent memory damage, as demonstrated by Gilderoy Lockhart's 
+backfiring Memory Charm.
+
+PRIOR INCANTATO
+Pronunciation: pry-OR in-can-TAH-toh
+Effect: Reveals the last spell cast by a wand, producing a ghostly echo of its effect.
+Notes: Amos Diggory uses this spell to reveal that Harry's wand cast the Dark Mark at 
+the Quidditch World Cup. Different from Priori Incantatem, which occurs when twin wands 
+are forced to duel.
+
+SERPENSORTIA
+Pronunciation: ser-pen-SOR-shah
+Effect: Conjures a serpent from the tip of the caster's wand.
+Notes: Draco Malfoy uses this spell during a Dueling Club session. The serpent is real 
+and potentially dangerous. Can be countered with Vipera Evanesca, which vanishes snakes.
+
+RIDDIKULUS
+See Defensive Spells section above.
+
+INCENDIO (Fire-Making Spell)
+Pronunciation: in-SEN-dee-oh
+Effect: Conjures fire from the caster's wand.
+Notes: The size and intensity of the flames can be controlled by the caster's intent and 
+skill. Hermione uses this spell frequently to create fires for light and warmth.
+
+AGUAMENTI (Water-Making Spell)
+Pronunciation: ah-gwah-MEN-tee
+Effect: Conjures clean, drinkable water from the tip of the caster's wand.
+Notes: The amount of water produced depends on the caster's concentration and magical 
+power. Can be used to extinguish fires or provide drinking water in emergencies.
